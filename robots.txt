@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://CBarbecue.github.io/sitemap.xml
