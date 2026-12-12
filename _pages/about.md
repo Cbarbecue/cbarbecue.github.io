@@ -2,14 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Student / Researcher in [Your Field] · <a href="https://your-university.edu">Your University or Lab</a>
+subtitle: Master's Student in Quantum Technologies · <a href="https://www.unistra.fr/en">University of Strasbourg</a>
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: true # set to false for a rectangle photo
+  image_circular: false # set to false for a rectangle photo
   more_info: >
-    <p>Department of [Your Department]</p>
+    <p>Department of Physics and Engineering</p>
     <p>Strasbourg, France</p>
 
 selected_papers: false # flip to true once you have your first paper or preprint
@@ -24,8 +24,8 @@ latest_posts:
   enabled: false # set to true only if you write blog posts in _posts/
 ---
 
-Hi! I'm **[Your Name]**, a [master's student / PhD candidate / researcher] working on **[your main topic]** at **[Your Institution]**.
+Hi! I'm **Corentin**, a master's student in Quantum Technologies currently working on **optical trapping** at the **Institut de science et d'ingénierie supramoléculaires (ISIS)** within the [LIMACS](https://nano.isis.unistra.fr/) group.
 
-I'm interested in [2–3 concrete research questions or themes you care about—written the way you'd explain them over coffee]. Right now, I'm focusing on [what you are currently building, studying, or experimenting with].
+I'm interested in the optical levitation of photoluminescent nanoparticles and cooling them down to the quantum ground state. Right now, I'm focusing on feedback control of these systems to experimentally demonstrate stochastic thermodynamics relations.
 
 Alongside my research, I keep a collection of public working notes on things I'm learning, reading, and trying to understand more clearly. If you're working on related ideas—or spot a mistake anywhere on this site—feel free to send me an email.
