@@ -64,6 +64,7 @@ Fourteen-week R&D internship bridging live-cell thermal hardware engineering and
 * **Simulation of mutual linearity in nonequilibrium Brownian dynamics** *(Scientific Poster, 2026)*  
   Albert Mridul Grass, **Corentin Berhault**, Dima Borishkovsky, Pedro Harunari, Eloïse Devaux, Cyriaque Genet, Salambô Dago — *ISIS (UMR 7006, Université de Strasbourg) & CINaM (Aix-Marseille Université / CNRS)*.  
   *Simulated overdamped Langevin dynamics of an optically trapped silica nanoparticle under Red Pitaya threshold-triggered feedback kicks, verifying mutual linearity of stationary states and Laplace-transformed relaxation currents across perturbation strengths.*
+
 ---
 
 ### Education
