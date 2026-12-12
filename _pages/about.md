@@ -1,6 +1,6 @@
 ---
-layout: about
-title: about
+layout: About
+title: About
 permalink: /
 subtitle: Master's Student in Quantum Technologies · <a href="https://www.unistra.fr/en">University of Strasbourg</a>
 
